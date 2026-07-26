@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CityGaussianV2 large-scale 2D Gaussian reconstruction rendered interactively with Spark 2.0."
+    />
+    <title>CityGaussianV2 · 交互式城市重建</title>
+    <script type="module" crossorigin src="./assets/index-_HQy8adm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DWDRlFnF.css">
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">CityGaussianV2 · Spark 2.0</p>
+        <h1>大规模城市高斯重建</h1>
+        <p class="lede">
+          从多视图图像恢复的 Gaussian 场景。打开即为可靠的原始视角，也可直接拖动查看。
+        </p>
+      </header>
+
+      <nav class="scene-tabs" id="sceneTabs" aria-label="场景选择"></nav>
+
+      <section class="viewer-card" id="viewerCard" aria-label="交互式三维场景">
+        <div id="viewport"></div>
+
+        <div class="loading-panel" id="loadingPanel">
+          <div class="spinner" aria-hidden="true"></div>
+          <strong id="loadingTitle">正在连接城市模型</strong>
+          <span id="loadingDetail">先显示整体，再按视角流式补充细节</span>
+          <div class="progress-track" aria-hidden="true">
+            <i id="progressBar"></i>
+          </div>
+        </div>
+
+        <div class="viewer-topbar">
+          <div>
+            <strong id="sceneTitle">CityGaussianV2</strong>
+            <span id="sceneMeta">正在准备作者发布的完整场景</span>
+          </div>
+          <button class="icon-button" id="fullscreenButton" type="button">
+            全屏
+          </button>
+        </div>
+
+        <div class="viewer-toolbar" aria-label="视角控制">
+          <button class="view-button active" id="tourButton" type="button">
+            自动漫游
+          </button>
+          <button class="view-button" id="overviewButton" type="button">
+            全景
+          </button>
+          <button class="view-button" id="topButton" type="button">
+            鸟瞰
+          </button>
+          <button class="view-button" id="flipButton" type="button" disabled>
+            翻到背面
+          </button>
+        </div>
+
+        <p class="viewer-hint" id="viewerHint">
+          双击建筑锁定中心 · 拖动旋转 · 滚轮缩放
+        </p>
+      </section>
+
+      <footer>
+        <span>CityGaussianV2 checkpoint → 2D Gaussian PLY → RAD/RADC LOD</span>
+        <a href="https://github.com/Linketic/CityGaussian" target="_blank" rel="noreferrer">
+          Project source
+        </a>
+      </footer>
+    </main>
+
+  </body>
+</html>

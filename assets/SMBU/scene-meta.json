@@ -1,0 +1,40 @@
+{
+  "source_checkpoint": "/data1/seu/checkpoints/CityGaussianV2/SMBU/SMBU/checkpoints/epoch=60-step=30000.ckpt",
+  "output_ply": "/data1/seu/citygaussian-web/SMBU/source/scene_2dgs_full.ply",
+  "input_gaussians": 5426984,
+  "output_gaussians": 5426984,
+  "rejected": {
+    "non_finite": 0,
+    "low_opacity": 0,
+    "outside_robust_aabb": 0,
+    "oversized_scale": 0,
+    "invalid_rotation": 0
+  },
+  "sh_degree": 2,
+  "center_world": [
+    0.08364055305719376,
+    0.3298320174217224,
+    1.8266575336456299
+  ],
+  "robust_aabb_world": {
+    "min": [
+      -8.154104232788086,
+      -9.223812103271484,
+      0.6753673553466797
+    ],
+    "max": [
+      8.962286949157715,
+      8.621309280395508,
+      2.4353837966918945
+    ]
+  },
+  "output_payload_bytes": 890025376,
+  "output_file_bytes": 890026435,
+  "min_opacity": 0.003,
+  "max_log_scale": 5.5,
+  "keep_all": true,
+  "requested_xy_aabb": null,
+  "flat_axis": "local_z",
+  "flat_axis_log_scale": -100.0,
+  "elapsed_seconds": 3.140669345855713
+}

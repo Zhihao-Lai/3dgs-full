@@ -1,0 +1,44 @@
+{
+  "source_checkpoint": "/data1/seu/checkpoints/CityGaussianV2/MatrixCity_Street/MatrixCity_Street/checkpoints/epoch=8-step=30000.ckpt",
+  "output_ply": "/data1/seu/citygaussian-web/MatrixCity_Street/source/scene_2dgs_block_004_001_v4.ply",
+  "input_gaussians": 7400446,
+  "output_gaussians": 1265908,
+  "rejected": {
+    "non_finite": 0,
+    "low_opacity": 97623,
+    "outside_robust_aabb": 6036464,
+    "oversized_scale": 451,
+    "invalid_rotation": 0
+  },
+  "sh_degree": 2,
+  "center_world": [
+    -500.0,
+    -250.0,
+    10.828279495239258
+  ],
+  "robust_aabb_world": {
+    "min": [
+      -620.0,
+      -310.0,
+      -14.084758758544922
+    ],
+    "max": [
+      -380.0,
+      -190.0,
+      47.91556167602539
+    ]
+  },
+  "output_payload_bytes": 207608912,
+  "output_file_bytes": 207609971,
+  "min_opacity": 0.003,
+  "max_log_scale": 2.0,
+  "requested_xy_aabb": [
+    -600.0,
+    -400.0,
+    -300.0,
+    -200.0
+  ],
+  "flat_axis": "local_z",
+  "flat_axis_log_scale": -100.0,
+  "elapsed_seconds": 9.362722396850586
+}
